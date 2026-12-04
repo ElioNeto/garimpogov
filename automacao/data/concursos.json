@@ -1,7 +1,7 @@
 {
   "meta": {
-    "ultima_coleta": "2026-11-10T16:28:38.375267+00:00",
-    "total_concursos": 489
+    "ultima_coleta": "2026-12-04T17:02:08.833774+00:00",
+    "total_concursos": 488
   },
   "concursos": [
     {
@@ -6970,19 +6970,6 @@
       "id": "edbb6ee7-c674-47a5-bf11-30aa8344513e",
       "data_coleta": "2026-09-13T13:17:09.530771+00:00",
       "data_publicacao": "2026-09-13"
-    },
-    {
-      "instituicao": "SETEC - Serviços Técnicos Gerais de Campinas",
-      "orgao": "São Paulo - SP",
-      "cargos": [],
-      "salario_maximo": "R$ 10.428,05",
-      "link_edital": "https://www.pciconcursos.com.br/noticias/setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428",
-      "data_encerramento": "04/12/2026",
-      "data_publicacao": "13/09/2026",
-      "status": "aberto",
-      "fonte": "PCI",
-      "id": "601b60ca-27f7-4572-9252-73fcf0fa5127",
-      "data_coleta": "2026-09-13T13:17:09.530919+00:00"
     },
     {
       "instituicao": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",

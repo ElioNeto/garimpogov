@@ -1,8 +1,8 @@
 # GarimpoGov — Todos os Concursos Abertos
 
-_Atualizado em 03/12/2026_
+_Atualizado em 04/12/2026_
 
-Total: **489** concursos encontrados.
+Total: **488** concursos encontrados.
 
 ---
 
@@ -406,7 +406,7 @@ Total: **489** concursos encontrados.
 
 ---
 
-## PCI (336)
+## PCI (335)
 
 ### Comando da Aeronáutica
 [🔗 Edital](https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-sp-abre-235-vagas-de-nivel-medio-para-o-curso-de-formacao-de-sargentos)
@@ -2053,12 +2053,6 @@ Total: **489** concursos encontrados.
 [🔗 Edital](https://www.pciconcursos.com.br/noticias/camara-de-itanhaem-sp-abre-concurso-publico-com-salarios-de-ate-7)
 - **Órgão/Local:** SP, São Paulo - SP
 - **Salário máx.:** R$ 7.097,00
-
-### SETEC - Serviços Técnicos Gerais de Campinas
-[🔗 Edital](https://www.pciconcursos.com.br/noticias/setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428)
-- **Órgão/Local:** São Paulo - SP
-- **Salário máx.:** R$ 10.428,05
-- **Encerramento:** 04/12/2026
 
 ### FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar
 [🔗 Edital](https://www.pciconcursos.com.br/noticias/famesp-anuncia-processo-seletivo-para-medic)
