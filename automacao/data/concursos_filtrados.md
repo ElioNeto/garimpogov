@@ -1,6 +1,6 @@
 # GarimpoGov — Concursos Filtrados (TI + Professor de Inglês)
 
-_Atualizado em 27/12/2026_
+_Atualizado em 28/12/2026_
 
 Total: **15** concursos encontrados.
 
