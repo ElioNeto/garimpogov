@@ -1,6 +1,6 @@
 # GarimpoGov — Todos os Concursos Abertos
 
-_Atualizado em 31/12/2026_
+_Atualizado em 01/01/2027_
 
 Total: **488** concursos encontrados.
 
